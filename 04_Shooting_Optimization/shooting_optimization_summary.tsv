@@ -1,0 +1,5 @@
+﻿"Scenario"	"Players"	"Version"	"Action"	"PacketCount"	"PacketsPerSec"	"TotalBytes"	"BytesPerSec"	"AvgPacketSize"	"MaxPacketSize"	"P95PacketSize"
+"p2_after_shooting"	"2"	"after"	"shooting"	"1119"	"111.9"	"66559"	"6655.9"	"59.48"	"96"	"74"
+"p2_before_shooting"	"2"	"before"	"shooting"	"1095"	"109.5"	"106398"	"10639.8"	"97.17"	"203"	"158"
+"p3_after_shooting"	"3"	"after"	"shooting"	"925"	"92.5"	"60150"	"6015"	"65.03"	"101"	"87"
+"p3_before_shooting"	"3"	"before"	"shooting"	"920"	"92"	"104549"	"10454.9"	"113.64"	"230"	"185"

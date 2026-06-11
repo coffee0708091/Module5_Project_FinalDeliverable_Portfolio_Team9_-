@@ -1,0 +1,5 @@
+﻿"Scenario"	"Players"	"Boxes"	"Action"	"PacketCount"	"PacketsPerSec"	"TotalBytes"	"BytesPerSec"	"AvgPacketSize"	"MaxPacketSize"	"P95PacketSize"
+"p2_box18_interact"	"2"	"18"	"interact"	"1055"	"105.5"	"78676"	"7867.6"	"74.57"	"122"	"117"
+"p2_box3_interact"	"2"	"3"	"interact"	"1025"	"102.5"	"72013"	"7201.3"	"70.26"	"142"	"116"
+"p3_box18_interact"	"3"	"18"	"interact"	"1129"	"112.9"	"84030"	"8403"	"74.43"	"226"	"108"
+"p3_box3_interact"	"3"	"3"	"interact"	"1217"	"121.7"	"87031"	"8703.1"	"71.51"	"122"	"94"

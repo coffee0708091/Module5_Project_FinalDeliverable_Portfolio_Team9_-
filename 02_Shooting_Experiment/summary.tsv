@@ -1,0 +1,7 @@
+﻿"Scenario"	"Players"	"Boxes"	"Action"	"PacketCount"	"PacketsPerSec"	"TotalBytes"	"BytesPerSec"	"AvgPacketSize"	"MaxPacketSize"	"P95PacketSize"
+"p2_idle"	"2"	"-"	"idle"	"769"	"76.9"	"43137"	"4313.7"	"56.09"	"96"	"70"
+"p2_movement"	"2"	"-"	"movement"	"1117"	"111.7"	"76633"	"7663.3"	"68.61"	"145"	"95"
+"p2_shooting"	"2"	"-"	"shooting"	"903"	"90.3"	"127790"	"12779"	"141.52"	"319"	"271"
+"p3_idle"	"3"	"-"	"idle"	"913"	"91.3"	"55168"	"5516.8"	"60.42"	"85"	"70"
+"p3_movement"	"3"	"-"	"movement"	"1323"	"132.3"	"93273"	"9327.3"	"70.5"	"163"	"95"
+"p3_shooting"	"3"	"-"	"shooting"	"895"	"89.5"	"130135"	"13013.5"	"145.4"	"337"	"279"
